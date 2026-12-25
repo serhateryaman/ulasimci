@@ -1,6 +1,6 @@
 <p align="center"><img src="gorseller/simge.svg" width="112" alt="Ulaşımcı simgesi"></p>
 <h1 align="center">Ulaşımcı</h1>
-<p align="center">İstanbul ve Yalova içinde, 81 il arasında toplu ulaşım: rota, süre, ücret ve canlı takip.</p>
+<p align="center">Ankara, İstanbul ve Yalova içinde, 81 il arasında toplu ulaşım: rota, süre, ücret ve canlı takip.</p>
 <p align="center"><a href="https://github.com/serhateryaman/ulasimci/releases/latest"><b>Android için indir (APK)</b></a> · <a href="#english">English</a></p>
 
 <p align="center">
@@ -13,16 +13,24 @@
 <img src="gorseller/5-sehirlerarasi.png" width="32%" alt="Şehirlerarası ulaşım">
 <img src="gorseller/6-duyurular.png" width="32%" alt="Duyurular">
 </p>
+<p align="center">
+<img src="gorseller/7-ankara-rota.png" width="32%" alt="Ankara'da metro rotası ve hat duyurusu">
+<img src="gorseller/8-canli-trafik.png" width="32%" alt="Rota üzerinde canlı trafik">
+<img src="gorseller/9-favoriler.png" width="32%" alt="Ankara hatları ve favoriler">
+</p>
 
 ## Neler yapar?
 
-- **Kapıdan kapıya rota.** Metro, Marmaray, metrobüs, otobüs, tramvay, füniküler, teleferik, vapur, deniz otobüsü, havalimanı otobüsü, minibüs, dolmuş ve taksi bir arada.
-- **Trafik hesaba katılır.** İstanbul'da canlı trafik, diğer saatler için o günün ve saatin beklenen trafiği kullanılır.
+- **Kapıdan kapıya rota.** Metro, Marmaray, Başkentray, metrobüs, otobüs, tramvay, füniküler, teleferik, vapur, deniz otobüsü, havalimanı otobüsü, minibüs, dolmuş ve taksi bir arada.
+- **Trafik hesaba katılır.** İstanbul'da canlı trafik yolların renginden okunur; diğer saatler için o günün ve saatin beklenen trafiği kullanılır.
 - **Ücret hesaplanır.** Kart türüne, mesafeye ve aktarma indirimine göre toplam ücret yazılır. Bilinmeyen ücret açıkça belirtilir.
 - **Yer altı aktarmalar.** İstasyonlar arasındaki geçitler gerçek uzunluklarıyla hesaplanır; sokağa çıkman gerekmiyorsa söylenir.
 - **Şehirlerarası ulaşım.** Uçak, tren, otobüs ve deniz otobüsü; birden çok aracı birleştiren seçenekler, terminaller ve en düşük fiyatlar.
 - **Canlı takip.** Bütün yol haritada görünür; bineceğin, ineceğin ve aktarma yapacağın yer sesli söylenir.
 - **İleri tarihli plan.** Kalkış veya en geç varış gününü ve saatini seçebilirsin.
+- **Hattında duyuru varsa** hattın sayfasında ve rotanda görürsün.
+- **Favori durak ve hatlar.** Yıldızladığın duraklar ana ekranda, widget'ta ve uygulama simgesinin kısayollarında bir dokunuş uzağında.
+- **İnternetsiz de çalışır.** Rotalar ve saatler telefondaki veriyle hesaplanır; canlı bilgiler bağlantı gelince eklenir.
 - **Paylaşılabilir plan, duyurular ve ana ekran widget'ı.**
 - **On bir dil:** Türkçe, Almanca, Arapça, Çince, Farsça, Fransızca, Hintçe, İngilizce, İspanyolca, Japonca, Rusça.
 
@@ -43,13 +51,14 @@ Android 10 ve üstünde çalışır, Android 16 için hazırlanmıştır. Uygula
 - Ulaşımcı bağımsız bir uygulamadır; hiçbir kurumun resmî uygulaması değildir.
 - Marmaray, M11, T6, vapur, minibüs ve dolmuş saatleri yaklaşıktır. Şehirlerarası kalkış saatleri, biletindeki saati girmezsen varsayımdır.
 - Uçakta ve tünelde GPS olmadığında konumun tahminidir; uygulama bunu belirtir.
-- Yalova'da canlı trafik verisi yoktur; bazı köy ve ilçe hatları eksiktir.
+- Yalova'da canlı trafik verisi yoktur; bazı köy hatları eksiktir.
+- Ankara'da canlı trafik ve araç konumu yayımlanmaz. Dolmuş, Başkentray ve havalimanı servisi saatleri yaklaşıktır; birçok otobüs durağının yeri adresinden kestirilmiştir.
 
 **Gizlilik:** Hesap, reklam ve izleyici yoktur. Kayıtlı yerlerin telefonunda kalır. Harita, adres arama ve yürüyüş yolu için gereken konumlar OpenFreeMap, Photon ve FOSSGIS hizmetlerine gönderilir.
 
 ## Veri kaynakları ve teşekkür
 
-İETT, Metro İstanbul, İBB Açık Veri Portalı, Şehir Hatları, Havaist, Yalova Ulaş, Çınarcık Belediyesi, feribotseferleri.com.tr, minibussaatleri.com, dolmus.net, hemenhesap.com, enuygun.com (taban fiyatlar) · © [OpenStreetMap](https://www.openstreetmap.org/copyright) katkıcıları (ODbL) · OpenFreeMap, OpenMapTiles, Photon, FOSSGIS/OSRM, MapLibre · Onest ve Vazirmatn yazı tipleri (OFL).
+EGO, İETT, Metro İstanbul, İBB Açık Veri Portalı, Şehir Hatları, Havaist, Yalova Ulaş, Çınarcık Belediyesi, feribotseferleri.com.tr, minibussaatleri.com, dolmus.net, hemenhesap.com, enuygun.com (taban fiyatlar) · © [OpenStreetMap](https://www.openstreetmap.org/copyright) katkıcıları (ODbL) · OpenFreeMap, OpenMapTiles, Photon, FOSSGIS/OSRM, MapLibre · Onest ve Vazirmatn yazı tipleri (OFL).
 
 `veri/` klasörü, uygulamanın indirdiği imzalı veri güncellemeleridir.
 
@@ -61,6 +70,6 @@ Android 10 ve üstünde çalışır, Android 16 için hazırlanmıştır. Uygula
 
 ## English
 
-**Ulaşımcı** (shown as *Journeyer* in English) plans public transport door to door in Istanbul and Yalova and between all 81 provinces of Türkiye. It considers traffic, calculates fares, finds underground transfers, tracks your trip live with voice guidance, and has a home-screen widget. It comes in 11 languages and runs on Android 10 or later.
+**Ulaşımcı** (shown as *Journeyer* in English) plans public transport door to door in Ankara, Istanbul and Yalova and between all 81 provinces of Türkiye. It considers traffic, calculates fares, finds underground transfers, tracks your trip live with voice guidance, and has a home-screen widget. It comes in 11 languages and runs on Android 10 or later.
 
 [Download the APK](https://github.com/serhateryaman/ulasimci/releases/latest), open it and allow the installation. Some timetables are approximate, and this is not an official app of any operator. No account, ads or trackers. All rights reserved; personal use only.
