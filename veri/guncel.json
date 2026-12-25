@@ -1,0 +1,23 @@
+{
+ "uygulama": {
+  "kod": 4,
+  "ad": "1.3"
+ },
+ "dosyalar": {
+  "network.bin": {
+   "surum": 2026122601,
+   "bicim": 2,
+   "sha256": "56eace6d677abf3cd33d87044256d85440dd35cec093409cb42f37989a0a2aa5"
+  },
+  "prices.json": {
+   "surum": 2026122502,
+   "bicim": 2,
+   "sha256": "9e006f7a3ec7df894c0767a39d6c3c1d87421379f17623c1c340a07536932228"
+  },
+  "places.bin": {
+   "surum": 2026122502,
+   "bicim": 2,
+   "sha256": "aa65f390d08908e50394d21ed4d2f3d3b52d2732adb2ce81e86ff59ca1a57da0"
+  }
+ }
+}

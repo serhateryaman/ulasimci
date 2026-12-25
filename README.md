@@ -1,0 +1,66 @@
+<p align="center"><img src="gorseller/simge.svg" width="112" alt="Ulaşımcı simgesi"></p>
+<h1 align="center">Ulaşımcı</h1>
+<p align="center">İstanbul ve Yalova içinde, 81 il arasında toplu ulaşım: rota, süre, ücret ve canlı takip.</p>
+<p align="center"><a href="https://github.com/serhateryaman/ulasimci/releases/latest"><b>Android için indir (APK)</b></a> · <a href="#english">English</a></p>
+
+<p align="center">
+<img src="gorseller/1-ana-ekran.png" width="250" alt="Ana ekran">
+<img src="gorseller/2-sonuclar.png" width="250" alt="Rota seçenekleri">
+<img src="gorseller/3-yer-alti-aktarma.png" width="250" alt="Yer altı aktarma">
+</p>
+<p align="center">
+<img src="gorseller/4-canli-takip.png" width="250" alt="Hızlı trende canlı takip">
+<img src="gorseller/5-sehirlerarasi.png" width="250" alt="Şehirlerarası ulaşım">
+<img src="gorseller/6-duyurular.png" width="250" alt="Duyurular">
+</p>
+
+## Neler yapar?
+
+- **Kapıdan kapıya rota.** Metro, Marmaray, metrobüs, otobüs, tramvay, füniküler, teleferik, vapur, deniz otobüsü, havalimanı otobüsü, minibüs, dolmuş ve taksi bir arada.
+- **Trafik hesaba katılır.** İstanbul'da canlı trafik, diğer saatler için o günün ve saatin beklenen trafiği kullanılır.
+- **Ücret hesaplanır.** Kart türüne, mesafeye ve aktarma indirimine göre toplam ücret yazılır. Bilinmeyen ücret açıkça belirtilir.
+- **Yer altı aktarmalar.** İstasyonlar arasındaki geçitler gerçek uzunluklarıyla hesaplanır; sokağa çıkman gerekmiyorsa söylenir.
+- **Şehirlerarası ulaşım.** Uçak, tren, otobüs ve deniz otobüsü; birden çok aracı birleştiren seçenekler, terminaller ve en düşük fiyatlar.
+- **Canlı takip.** Bütün yol haritada görünür; bineceğin, ineceğin ve aktarma yapacağın yer sesli söylenir.
+- **İleri tarihli plan.** Kalkış veya en geç varış gününü ve saatini seçebilirsin.
+- **Paylaşılabilir plan, duyurular ve ana ekran widget'ı.**
+- **On bir dil:** Türkçe, Almanca, Arapça, Çince, Farsça, Fransızca, Hintçe, İngilizce, İspanyolca, Japonca, Rusça.
+
+<p align="center"><img src="gorseller/widget.png" width="330" alt="Ana ekran widget'ı"></p>
+
+## Kurulum
+
+1. [Son sürüm](https://github.com/serhateryaman/ulasimci/releases/latest) sayfasından APK dosyasını telefonuna indir.
+2. Dosyayı aç. Android sorarsa tarayıcına bu yükleme için izin ver.
+3. Uygulamayı aç; konum izni yalnızca bulunduğun yerden rota ve canlı takip için istenir.
+
+Android 10 ve üstünde çalışır, Android 16 için hazırlanmıştır. Uygulamayı yalnızca bu sayfadan indir. İmza sertifikasının SHA-256 özeti:
+
+`2b4be4e5353fe1732d83f0c7fbaf98da6e9c21fe4a731d90d67c6c32e2b1aa94`
+
+## Bilmen gerekenler
+
+- Ulaşımcı bağımsız bir uygulamadır; hiçbir kurumun resmî uygulaması değildir.
+- Marmaray, M11, T6, vapur, minibüs ve dolmuş saatleri yaklaşıktır. Şehirlerarası kalkış saatleri, biletindeki saati girmezsen varsayımdır.
+- Uçakta ve tünelde GPS olmadığında konumun tahminidir; uygulama bunu belirtir.
+- Yalova'da canlı trafik verisi yoktur; bazı köy ve ilçe hatları eksiktir.
+
+**Gizlilik:** Hesap, reklam ve izleyici yoktur. Kayıtlı yerlerin telefonunda kalır. Harita, adres arama ve yürüyüş yolu için gereken konumlar OpenFreeMap, Photon ve FOSSGIS hizmetlerine gönderilir.
+
+## Veri kaynakları ve teşekkür
+
+İETT, Metro İstanbul, İBB Açık Veri Portalı, Şehir Hatları, Havaist, Yalova Ulaş, Çınarcık Belediyesi, feribotseferleri.com.tr, minibussaatleri.com, dolmus.net, hemenhesap.com, enuygun.com (taban fiyatlar) · © [OpenStreetMap](https://www.openstreetmap.org/copyright) katkıcıları (ODbL) · OpenFreeMap, OpenMapTiles, Photon, FOSSGIS/OSRM, MapLibre · Onest ve Vazirmatn yazı tipleri (OFL).
+
+`veri/` klasörü, uygulamanın indirdiği imzalı veri güncellemeleridir.
+
+## Haklar
+
+© 2026 serhateryaman. **Tüm hakları saklıdır.** Uygulamayı kişisel kullanım için indirip kurabilirsin; kopyalamak, değiştirmek, yeniden dağıtmak veya başka adla yayımlamak yasaktır. Üçüncü taraf bileşenler ve OpenStreetMap'ten türetilen veri kendi lisanslarına bağlıdır. Ayrıntı: [LICENSE](LICENSE). Kaynak kodu bu depoda yer almaz.
+
+---
+
+## English
+
+**Ulaşımcı** (shown as *Journeyer* in English) plans public transport door to door in Istanbul and Yalova and between all 81 provinces of Türkiye. It considers traffic, calculates fares, finds underground transfers, tracks your trip live with voice guidance, and has a home-screen widget. It comes in 11 languages and runs on Android 10 or later.
+
+[Download the APK](https://github.com/serhateryaman/ulasimci/releases/latest), open it and allow the installation. Some timetables are approximate, and this is not an official app of any operator. No account, ads or trackers. All rights reserved; personal use only.
