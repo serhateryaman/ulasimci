@@ -4,14 +4,14 @@
 <p align="center"><a href="https://github.com/serhateryaman/ulasimci/releases/latest"><b>Android için indir (APK)</b></a> · <a href="#english">English</a></p>
 
 <p align="center">
-<img src="gorseller/1-ana-ekran.png" width="250" alt="Ana ekran">
-<img src="gorseller/2-sonuclar.png" width="250" alt="Rota seçenekleri">
-<img src="gorseller/3-yer-alti-aktarma.png" width="250" alt="Yer altı aktarma">
+<img src="gorseller/1-ana-ekran.png" width="32%" alt="Ana ekran">
+<img src="gorseller/2-sonuclar.png" width="32%" alt="Rota seçenekleri">
+<img src="gorseller/3-yer-alti-aktarma.png" width="32%" alt="Yer altı aktarma">
 </p>
 <p align="center">
-<img src="gorseller/4-canli-takip.png" width="250" alt="Hızlı trende canlı takip">
-<img src="gorseller/5-sehirlerarasi.png" width="250" alt="Şehirlerarası ulaşım">
-<img src="gorseller/6-duyurular.png" width="250" alt="Duyurular">
+<img src="gorseller/4-canli-takip.png" width="32%" alt="Hızlı trende canlı takip">
+<img src="gorseller/5-sehirlerarasi.png" width="32%" alt="Şehirlerarası ulaşım">
+<img src="gorseller/6-duyurular.png" width="32%" alt="Duyurular">
 </p>
 
 ## Neler yapar?
