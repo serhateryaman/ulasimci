@@ -28,6 +28,11 @@
 <img src="gorseller/14-bursa.png" width="32%" alt="Bursa metrosunda B2 hattı">
 <img src="gorseller/15-iller.png" width="32%" alt="Şehir seçimi: yazarak arama">
 </p>
+<p align="center">
+<img src="gorseller/16-guven-etiketi.png" width="32%" alt="Rota tercihi ve güven etiketleri">
+<img src="gorseller/17-inme-uyarisi.png" width="32%" alt="İnme uyarısı">
+<img src="gorseller/18-kendi-hattin.png" width="32%" alt="Kendi hattını ekleme">
+</p>
 
 ## Neler yapar?
 
@@ -38,6 +43,12 @@
 - **Şehirlerarası ulaşım.** Uçak, tren, otobüs ve deniz otobüsü; birden çok aracı birleştiren seçenekler, terminaller ve bilinen ya da tahmini fiyatlar.
 - **Bilet arama ve taksi çağırma.** Obilet, Enuygun, TCDD, İDO, BUDO ve Uber, desteklediği ölçüde rotan seçili açılır; BiTaksi de bir dokunuş uzağında. Ulaşımcı bilet satmaz, bu hizmetlerle ortaklığı yoktur.
 - **Canlı takip.** Bütün yol haritada görünür, geçilecek ara duraklar açılıp kapanır; bineceğin, ineceğin ve aktarma yapacağın yer sesli söylenir.
+- **İnme uyarısı.** İneceğin duraktan 1, 2 veya 3 durak önce ve inerken telefon titrer; sen inene kadar yineler. Bağlı saat bildirimleri gösteriyorsa o da titrer.
+- **Çıkış hatırlatması.** Seçtiğin rota için ne zaman çıkacağın hatırlatılır; uyarıdan önce trafiğe yeniden bakılır.
+- **Sana uygun rota.** En hızlı, en ucuz, en az yürüme, en az aktarma veya merdivensiz. Öğrenci, sosyal, 65 yaş üstü ve engelli kartları hesaba katılır.
+- **Güven etiketi.** Her saatin ve ücretin yanında resmî mi, yaklaşık mı, tahmini mi olduğu ve tarihi yazar. Yanlış bir bilgiyi uygulamadan bildirebilirsin.
+- **Kendi hattın.** Eksik bir otobüs, minibüs veya dolmuş hattını kendin ekleyebilirsin; rotalarında kullanılır, telefonunda kalır.
+- **Büyük yazı.** Uygulamanın yazılarını telefonunkinden bağımsız büyütebilirsin.
 - **İleri tarihli plan.** Kalkış veya en geç varış gününü ve saatini seçebilirsin.
 - **Hattında duyuru varsa** hattın sayfasında ve rotanda görürsün.
 - **Favori durak ve hatlar.** Yıldızladığın duraklar ana ekranda, widget'ta ve uygulama simgesinin kısayollarında bir dokunuş uzağında.
@@ -61,7 +72,7 @@ Android 10 ve üstünde çalışır, Android 16 için hazırlanmıştır. Uygula
 ## Bilmen gerekenler
 
 - Ulaşımcı bağımsız bir uygulamadır; hiçbir kurumun resmî uygulaması değildir.
-- Marmaray, M11, T6, vapur, minibüs ve dolmuş saatleri yaklaşıktır. Şehirlerarası kalkış saatleri, biletindeki saati girmezsen varsayımdır.
+- Marmaray, M11, T6, vapur, minibüs ve dolmuş saatleri yaklaşıktır. İstanbul'un minibüs güzergâhları İBB'nin Kasım 2026 listesine göre güncellendi; bu listeyle eklenen güzergâhların sefer aralığı tahmindir. Şehirlerarası kalkış saatleri, biletindeki saati girmezsen varsayımdır.
 - Uçakta ve tünelde GPS olmadığında konumun tahminidir; uygulama bunu belirtir.
 - Yalova'da canlı trafik verisi yoktur; bazı köy hatları eksiktir.
 - Ankara'da canlı trafik ve araç konumu yayımlanmaz. Dolmuş, Başkentray ve havalimanı servisi saatleri yaklaşıktır; birçok otobüs durağının yeri adresinden kestirilmiştir.
@@ -74,11 +85,11 @@ Android 10 ve üstünde çalışır, Android 16 için hazırlanmıştır. Uygula
 - Kars'ta dolmuş hatlarının güzergâhı, durakları, saatleri ve ücretleri yaklaşıktır; Akyaka treni resmî tarifeye göredir.
 - Şehirlerarası otobüs fiyatları tahmindir; uçak fiyatı gösterilmez.
 
-**Gizlilik:** Hesap, reklam ve izleyici yoktur. Kayıtlı yerlerin telefonunda kalır. Harita, adres arama, yürüyüş ve taksi yolu için gereken konumlar OpenFreeMap, Photon ve FOSSGIS hizmetlerine gönderilir. Uber düğmesine dokunursan yolculuğunun başlangıcı ve varışı Uber'e gider.
+**Gizlilik:** Hesap, reklam ve izleyici yoktur. Kayıtlı yerlerin telefonunda kalır. Harita, adres arama, yürüyüş ve taksi yolu ile kendi eklediğin hattın çizimi için gereken konumlar OpenFreeMap, Photon ve FOSSGIS hizmetlerine gönderilir. Uber düğmesine dokunursan yolculuğunun başlangıcı ve varışı Uber'e gider.
 
 ## Veri kaynakları ve teşekkür
 
-EGO, İETT, Metro İstanbul, İBB Açık Veri Portalı, [İzmir Büyükşehir Belediyesi Açık Veri Portalı](https://acikveri.bizizmir.com) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.tr); ESHOT, İZTAŞIT, İzmir Metro, İZBAN, İZDENİZ; durak adları ve süreler düzenlenmiştir), İzmir Büyükşehir Belediye Meclisi kararları (ücretler), Şehir Hatları, Havaist, Yalova Ulaş, Çınarcık Belediyesi, İDO, BUDO, Negmar, dolmus.net, hemenhesap.com (Yalova ve Kocaeli taksi tarifesi), AntalyaKart, [kk-gtfs](https://github.com/Egezenn/kk-gtfs) (CC0), Kahramanmaraş Büyükşehir Belediyesi (sefer çizelgeleri), Kocaeli Büyükşehir Belediyesi (e-komobil ücret listesi, açık veri portalı), Alanya Halk Otobüsleri Kooperatifi · uçuş ağı: [Vikipedi](https://en.wikipedia.org/wiki/List_of_airports_in_Turkey) (CC BY-SA 4.0) · © [OpenStreetMap](https://www.openstreetmap.org/copyright) katkıcıları (ODbL) · OpenFreeMap, OpenMapTiles, Photon, FOSSGIS/OSRM, MapLibre · Onest ve Vazirmatn yazı tipleri (OFL).
+EGO, İETT, Metro İstanbul, [İBB Açık Veri Portalı](https://data.ibb.gov.tr) ([İBB Açık Veri Lisansı](https://data.ibb.gov.tr/license); minibüs ve dolmuş güzergâhları düzenlenmiştir), [İzmir Büyükşehir Belediyesi Açık Veri Portalı](https://acikveri.bizizmir.com) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.tr); ESHOT, İZTAŞIT, İzmir Metro, İZBAN, İZDENİZ; durak adları ve süreler düzenlenmiştir), İzmir Büyükşehir Belediye Meclisi kararları (ücretler), Şehir Hatları, Havaist, Yalova Ulaş, Çınarcık Belediyesi, İDO, BUDO, Negmar, dolmus.net, hemenhesap.com (Yalova ve Kocaeli taksi tarifesi), AntalyaKart, [kk-gtfs](https://github.com/Egezenn/kk-gtfs) (CC0), Kahramanmaraş Büyükşehir Belediyesi (sefer çizelgeleri), Kocaeli Büyükşehir Belediyesi (e-komobil ücret listesi, açık veri portalı), Alanya Halk Otobüsleri Kooperatifi · uçuş ağı: [Vikipedi](https://en.wikipedia.org/wiki/List_of_airports_in_Turkey) (CC BY-SA 4.0) · © [OpenStreetMap](https://www.openstreetmap.org/copyright) katkıcıları (ODbL) · OpenFreeMap, OpenMapTiles, Photon, FOSSGIS/OSRM, MapLibre · Onest ve Vazirmatn yazı tipleri (OFL).
 
 `veri/` klasörü, uygulamanın indirdiği imzalı veri güncellemeleridir.
 
@@ -90,6 +101,6 @@ EGO, İETT, Metro İstanbul, İBB Açık Veri Portalı, [İzmir Büyükşehir Be
 
 ## English
 
-**Ulaşımcı** (shown as *Journeyer* in English) plans public transport door to door in Ankara, Antalya, Bursa, Gaziantep, Istanbul, Izmir, Kahramanmaraş, Kars, Kocaeli and Yalova and between all 81 provinces of Türkiye. It considers traffic, calculates fares, finds underground transfers, tracks your trip live with voice guidance, opens ticket and taxi services with your route, and has a home-screen widget. It comes in 11 languages and runs on Android 10 or later.
+**Ulaşımcı** (shown as *Journeyer* in English) plans public transport door to door in Ankara, Antalya, Bursa, Gaziantep, Istanbul, Izmir, Kahramanmaraş, Kars, Kocaeli and Yalova and between all 81 provinces of Türkiye. It considers traffic, calculates fares, finds underground transfers, tracks your trip live with voice guidance, opens ticket and taxi services with your route, and has a home-screen widget. It can alert you before your stop, remind you when to leave, prefer the cheapest, shortest-walk or step-free route, and shows how reliable each time and fare is. It comes in 11 languages and runs on Android 10 or later.
 
 [Download the APK](https://github.com/serhateryaman/ulasimci/releases/latest), open it and allow the installation. Some timetables are approximate, and this is not an official app of any operator. No account, ads or trackers. All rights reserved; personal use only.
