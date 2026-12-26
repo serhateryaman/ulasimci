@@ -5,9 +5,9 @@
  },
  "dosyalar": {
   "network.bin": {
-   "surum": 2026122602,
+   "surum": 2026122603,
    "bicim": 2,
-   "sha256": "e0b522dee5aa45bc3f609b54eb2dfe68d953abd47265539b6dca5bd62ba33602"
+   "sha256": "1cc891d70de5f8fb0417f60332cbef50d75b4a5653f062edf4b6cd751f5a9ba8"
   },
   "prices.json": {
    "surum": 2026122601,
