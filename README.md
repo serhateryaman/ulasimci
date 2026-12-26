@@ -45,6 +45,13 @@
 - **Canlı takip.** Bütün yol haritada görünür, geçilecek ara duraklar açılıp kapanır; bineceğin, ineceğin ve aktarma yapacağın yer sesli söylenir.
 - **İnme uyarısı.** İneceğin duraktan 1, 2 veya 3 durak önce ve inerken telefon titrer; sen inene kadar yineler. Bağlı saat bildirimleri gösteriyorsa o da titrer.
 - **Çıkış hatırlatması.** Seçtiğin rota için ne zaman çıkacağın hatırlatılır; uyarıdan önce trafiğe yeniden bakılır.
+- **Yolda yeni rota.** Aracı kaçırırsan, erken inersen, durağını geçersen ya da hattın kapanırsa bulunduğun yerden yeni rota kendiliğinden başlar. İstersen yalnızca önerir.
+- **Kapanan hattan geçirmez.** Kapalı hatlar, duraklar ve iptal edilen seferler duyurulardan okunur ve rotaya katılmaz.
+- **Düzenli yolculuklar.** Her gün gittiğin yolu günü ve saatiyle kaydedersin; o anki trafik ve duyurularla ne zaman çıkacağın bildirilir.
+- **Ulaşım harcaması.** Bindiğin araçların ücreti ay ay toplanır; İstanbul, Ankara ve Bursa'da onaylanabilen kart türleri için aylık abonmanla karşılaştırılır.
+- **Akıllı saat.** Yolculuğun her adımı kısa bir bildirim olarak çıkar; telefon bildirimlerini gösteren saatlerde bileğinden okunur.
+- **Yedekleme.** Yerlerin, hatların, yolculukların ve ayarların tek dosyaya kaydedilir, başka telefonda geri yüklenir.
+- **Ekran okuyucu.** Düğmeler, hatlar ve yönlendirmeler TalkBack için adlandırılmıştır.
 - **Sana uygun rota.** En hızlı, en ucuz, en az yürüme, en az aktarma veya merdivensiz. Öğrenci, sosyal, 65 yaş üstü ve engelli kartları hesaba katılır.
 - **Güven etiketi.** Her saatin ve ücretin yanında resmî mi, yaklaşık mı, tahmini mi olduğu ve tarihi yazar. Yanlış bir bilgiyi uygulamadan bildirebilirsin.
 - **Kendi hattın.** Eksik bir otobüs, minibüs veya dolmuş hattını kendin ekleyebilirsin; rotalarında kullanılır, telefonunda kalır.
@@ -85,7 +92,7 @@ Android 10 ve üstünde çalışır, Android 16 için hazırlanmıştır. Uygula
 - Kars'ta dolmuş hatlarının güzergâhı, durakları, saatleri ve ücretleri yaklaşıktır; Akyaka treni resmî tarifeye göredir.
 - Şehirlerarası otobüs fiyatları tahmindir; uçak fiyatı gösterilmez.
 
-**Gizlilik:** Hesap, reklam ve izleyici yoktur. Kayıtlı yerlerin telefonunda kalır. Harita, adres arama, yürüyüş ve taksi yolu ile kendi eklediğin hattın çizimi için gereken konumlar OpenFreeMap, Photon ve FOSSGIS hizmetlerine gönderilir. Uber düğmesine dokunursan yolculuğunun başlangıcı ve varışı Uber'e gider.
+**Gizlilik:** Hesap, reklam ve izleyici yoktur. Kayıtlı yerlerin, düzenli yolculukların ve harcamaların telefonunda kalır; yedek dosyasını yalnızca sen oluşturur ve saklarsın. Harita, adres arama, yürüyüş ve taksi yolu ile kendi eklediğin hattın çizimi için gereken konumlar OpenFreeMap, Photon ve FOSSGIS hizmetlerine gönderilir. Uber düğmesine dokunursan yolculuğunun başlangıcı ve varışı Uber'e gider.
 
 ## Veri kaynakları ve teşekkür
 
@@ -101,6 +108,6 @@ EGO, İETT, Metro İstanbul, [İBB Açık Veri Portalı](https://data.ibb.gov.tr
 
 ## English
 
-**Ulaşımcı** (shown as *Journeyer* in English) plans public transport door to door in Ankara, Antalya, Bursa, Gaziantep, Istanbul, Izmir, Kahramanmaraş, Kars, Kocaeli and Yalova and between all 81 provinces of Türkiye. It considers traffic, calculates fares, finds underground transfers, tracks your trip live with voice guidance, opens ticket and taxi services with your route, and has a home-screen widget. It can alert you before your stop, remind you when to leave, prefer the cheapest, shortest-walk or step-free route, and shows how reliable each time and fare is. It comes in 11 languages and runs on Android 10 or later.
+**Ulaşımcı** (shown as *Journeyer* in English) plans public transport door to door in Ankara, Antalya, Bursa, Gaziantep, Istanbul, Izmir, Kahramanmaraş, Kars, Kocaeli and Yalova and between all 81 provinces of Türkiye. It considers traffic, calculates fares, finds underground transfers, tracks your trip live with voice guidance, opens ticket and taxi services with your route, and has a home-screen widget. It can alert you before your stop, remind you when to leave, prefer the cheapest, shortest-walk or step-free route, and shows how reliable each time and fare is. It finds a new route when you miss a vehicle or a line closes, plans your regular trips, adds up your transport spending, sends each step to a smartwatch that mirrors phone notifications, and can back up your data to a file. It comes in 11 languages and runs on Android 10 or later.
 
 [Download the APK](https://github.com/serhateryaman/ulasimci/releases/latest), open it and allow the installation. Some timetables are approximate, and this is not an official app of any operator. No account, ads or trackers. All rights reserved; personal use only.
