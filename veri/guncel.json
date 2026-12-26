@@ -1,27 +1,27 @@
 {
  "uygulama": {
-  "kod": 4,
-  "ad": "1.3"
+  "kod": 1,
+  "ad": "1.0"
  },
  "dosyalar": {
   "network.bin": {
-   "surum": 2026122604,
-   "bicim": 2,
-   "sha256": "ced4ec21007afc5837f88ba69ecd1ac4d3a1142a690b1bdbd03f381b9e153705"
+   "surum": 2026122605,
+   "bicim": 3,
+   "sha256": "f8f51f666aca330bf218e4aacebca94571f8cfea03f9cdaca57083b38e5be23a"
   },
   "prices.json": {
    "surum": 2026122602,
-   "bicim": 2,
+   "bicim": 3,
    "sha256": "78a4b23b0ced99e048d7152f51ee9ccacaccd70e6e3381f7cb3d405dce501133"
   },
   "places.bin": {
-   "surum": 2026122602,
-   "bicim": 2,
-   "sha256": "ad8626727b80de25cc144aee05fdbbf1ee956392a9cd48c691d98c29f368e824"
+   "surum": 2026122603,
+   "bicim": 3,
+   "sha256": "77bbde8be404793d617749326d9ac1b2d3af90604da672f200e883362bd8de5c"
   },
   "saatler.bin": {
    "surum": 2026122601,
-   "bicim": 2,
+   "bicim": 3,
    "sha256": "be4c4c435ce1086b61abeba226dd861c0c17c7f2c94cf166656226aabdfd42a5"
   }
  }
