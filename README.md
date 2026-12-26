@@ -1,6 +1,6 @@
 <p align="center"><img src="gorseller/simge.svg" width="112" alt="Ulaşımcı simgesi"></p>
 <h1 align="center">Ulaşımcı</h1>
-<p align="center">Ankara, Antalya, İstanbul, Kocaeli ve Yalova içinde, 81 il arasında toplu ulaşım: rota, süre, ücret ve canlı takip.</p>
+<p align="center">Ankara, Antalya, Bursa, Gaziantep, İstanbul, İzmir, Kahramanmaraş, Kars, Kocaeli ve Yalova içinde, 81 il arasında toplu ulaşım: rota, süre, ücret ve canlı takip.</p>
 <p align="center"><a href="https://github.com/serhateryaman/ulasimci/releases/latest"><b>Android için indir (APK)</b></a> · <a href="#english">English</a></p>
 
 <p align="center">
@@ -23,6 +23,11 @@
 <img src="gorseller/11-taksi.png" width="32%" alt="Taksi seçeneği ve taksi çağırma düğmeleri">
 <img src="gorseller/12-bilet.png" width="32%" alt="Şehirlerarası yolculukta bilet arama düğmeleri">
 </p>
+<p align="center">
+<img src="gorseller/13-izmir.png" width="32%" alt="İzmir'de otobüs hattı ve canlı araçlar">
+<img src="gorseller/14-bursa.png" width="32%" alt="Bursa metrosunda B2 hattı">
+<img src="gorseller/15-iller.png" width="32%" alt="Şehir seçimi: yazarak arama">
+</p>
 
 ## Neler yapar?
 
@@ -38,6 +43,7 @@
 - **Favori durak ve hatlar.** Yıldızladığın duraklar ana ekranda, widget'ta ve uygulama simgesinin kısayollarında bir dokunuş uzağında.
 - **İnternetsiz de çalışır.** Rotalar ve saatler telefondaki veriyle hesaplanır; canlı bilgiler bağlantı gelince eklenir.
 - **Paylaşılabilir plan, duyurular ve ana ekran widget'ı.**
+- **Kolay şehir seçimi.** Bulunduğun ve son kullandığın şehirler en üsttedir; adını yazarak da bulursun.
 - **On bir dil:** Türkçe, Almanca, Arapça, Çince, Farsça, Fransızca, Hintçe, İngilizce, İspanyolca, Japonca, Rusça.
 
 <p align="center"><img src="gorseller/widget.png" width="330" alt="Ana ekran widget'ı"></p>
@@ -61,13 +67,18 @@ Android 10 ve üstünde çalışır, Android 16 için hazırlanmıştır. Uygula
 - Ankara'da canlı trafik ve araç konumu yayımlanmaz. Dolmuş, Başkentray ve havalimanı servisi saatleri yaklaşıktır; birçok otobüs durağının yeri adresinden kestirilmiştir.
 - Antalya'da hat ve saatler belediyenin resmî yayını değil, açık bir topluluk derlemesidir. Alanya otobüslerinin süreleri, HAVAŞ ve teleferik saatleri yaklaşıktır.
 - Kocaeli'de hat ve saatler açık bir topluluk derlemesinden, ücretler belediyenin listesinden gelir. Canlı trafik ve araç konumu yoktur; uzun hatların ara durak ücretleri yaklaşıktır.
+- İzmir'de duraklar, saatler, canlı otobüsler ve hat duyuruları belediyenin açık verisinden, ücretler belediye meclisi kararlarından gelir. İZBAN ve uzun hatların ücreti mesafeye göre yaklaşıktır. Minibüs ve dolmuş hatları yoktur.
+- Bursa'da BursaRay, tramvaylar, Uludağ teleferiği ve pazar günkü havalimanı otobüsü vardır; saatler sefer aralığından yaklaşıktır. İşletmecisi verisinin kullanılmasına izin vermediği için şehir içi otobüsler yoktur.
+- Gaziantep'te otobüs, tramvay ve GAZİRAY saatleri açık bir topluluk derlemesindendir; bazı hatların süresi uzaklıktan hesaplanır. Dolmuş hatları ve havalimanından dönüş otobüsleri yoktur.
+- Kahramanmaraş'ta kalkış saatleri belediyenin çizelgesindendir; duraklar, güzergâhlar ve yol süreleri yaklaşıktır. Havalimanı otobüsü uçuşlara göre değişir.
+- Kars'ta dolmuş hatlarının güzergâhı, durakları, saatleri ve ücretleri yaklaşıktır; Akyaka treni resmî tarifeye göredir.
 - Şehirlerarası otobüs fiyatları tahmindir; uçak fiyatı gösterilmez.
 
 **Gizlilik:** Hesap, reklam ve izleyici yoktur. Kayıtlı yerlerin telefonunda kalır. Harita, adres arama, yürüyüş ve taksi yolu için gereken konumlar OpenFreeMap, Photon ve FOSSGIS hizmetlerine gönderilir. Uber düğmesine dokunursan yolculuğunun başlangıcı ve varışı Uber'e gider.
 
 ## Veri kaynakları ve teşekkür
 
-EGO, İETT, Metro İstanbul, İBB Açık Veri Portalı, Şehir Hatları, Havaist, Yalova Ulaş, Çınarcık Belediyesi, İDO, BUDO, Negmar, dolmus.net, hemenhesap.com (Yalova ve Kocaeli taksi tarifesi), AntalyaKart, [kk-gtfs](https://github.com/Egezenn/kk-gtfs) (CC0), Kocaeli Büyükşehir Belediyesi (e-komobil ücret listesi, açık veri portalı), Alanya Halk Otobüsleri Kooperatifi · uçuş ağı: [Vikipedi](https://en.wikipedia.org/wiki/List_of_airports_in_Turkey) (CC BY-SA 4.0) · © [OpenStreetMap](https://www.openstreetmap.org/copyright) katkıcıları (ODbL) · OpenFreeMap, OpenMapTiles, Photon, FOSSGIS/OSRM, MapLibre · Onest ve Vazirmatn yazı tipleri (OFL).
+EGO, İETT, Metro İstanbul, İBB Açık Veri Portalı, [İzmir Büyükşehir Belediyesi Açık Veri Portalı](https://acikveri.bizizmir.com) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.tr); ESHOT, İZTAŞIT, İzmir Metro, İZBAN, İZDENİZ; durak adları ve süreler düzenlenmiştir), İzmir Büyükşehir Belediye Meclisi kararları (ücretler), Şehir Hatları, Havaist, Yalova Ulaş, Çınarcık Belediyesi, İDO, BUDO, Negmar, dolmus.net, hemenhesap.com (Yalova ve Kocaeli taksi tarifesi), AntalyaKart, [kk-gtfs](https://github.com/Egezenn/kk-gtfs) (CC0), Kahramanmaraş Büyükşehir Belediyesi (sefer çizelgeleri), Kocaeli Büyükşehir Belediyesi (e-komobil ücret listesi, açık veri portalı), Alanya Halk Otobüsleri Kooperatifi · uçuş ağı: [Vikipedi](https://en.wikipedia.org/wiki/List_of_airports_in_Turkey) (CC BY-SA 4.0) · © [OpenStreetMap](https://www.openstreetmap.org/copyright) katkıcıları (ODbL) · OpenFreeMap, OpenMapTiles, Photon, FOSSGIS/OSRM, MapLibre · Onest ve Vazirmatn yazı tipleri (OFL).
 
 `veri/` klasörü, uygulamanın indirdiği imzalı veri güncellemeleridir.
 
@@ -79,6 +90,6 @@ EGO, İETT, Metro İstanbul, İBB Açık Veri Portalı, Şehir Hatları, Havaist
 
 ## English
 
-**Ulaşımcı** (shown as *Journeyer* in English) plans public transport door to door in Ankara, Antalya, Istanbul, Kocaeli and Yalova and between all 81 provinces of Türkiye. It considers traffic, calculates fares, finds underground transfers, tracks your trip live with voice guidance, opens ticket and taxi services with your route, and has a home-screen widget. It comes in 11 languages and runs on Android 10 or later.
+**Ulaşımcı** (shown as *Journeyer* in English) plans public transport door to door in Ankara, Antalya, Bursa, Gaziantep, Istanbul, Izmir, Kahramanmaraş, Kars, Kocaeli and Yalova and between all 81 provinces of Türkiye. It considers traffic, calculates fares, finds underground transfers, tracks your trip live with voice guidance, opens ticket and taxi services with your route, and has a home-screen widget. It comes in 11 languages and runs on Android 10 or later.
 
 [Download the APK](https://github.com/serhateryaman/ulasimci/releases/latest), open it and allow the installation. Some timetables are approximate, and this is not an official app of any operator. No account, ads or trackers. All rights reserved; personal use only.
