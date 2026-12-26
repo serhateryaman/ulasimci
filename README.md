@@ -1,6 +1,6 @@
 <p align="center"><img src="gorseller/simge.svg" width="112" alt="Ulaşımcı simgesi"></p>
 <h1 align="center">Ulaşımcı</h1>
-<p align="center">Ankara, İstanbul ve Yalova içinde, 81 il arasında toplu ulaşım: rota, süre, ücret ve canlı takip.</p>
+<p align="center">Ankara, Antalya, İstanbul ve Yalova içinde, 81 il arasında toplu ulaşım: rota, süre, ücret ve canlı takip.</p>
 <p align="center"><a href="https://github.com/serhateryaman/ulasimci/releases/latest"><b>Android için indir (APK)</b></a> · <a href="#english">English</a></p>
 
 <p align="center">
@@ -25,7 +25,7 @@
 - **Trafik hesaba katılır.** İstanbul'da canlı trafik yolların renginden okunur; diğer saatler için o günün ve saatin beklenen trafiği kullanılır.
 - **Ücret hesaplanır.** Kart türüne, mesafeye ve aktarma indirimine göre toplam ücret yazılır. Bilinmeyen ücret açıkça belirtilir.
 - **Yer altı aktarmalar.** İstasyonlar arasındaki geçitler gerçek uzunluklarıyla hesaplanır; sokağa çıkman gerekmiyorsa söylenir.
-- **Şehirlerarası ulaşım.** Uçak, tren, otobüs ve deniz otobüsü; birden çok aracı birleştiren seçenekler, terminaller ve en düşük fiyatlar.
+- **Şehirlerarası ulaşım.** Uçak, tren, otobüs ve deniz otobüsü; birden çok aracı birleştiren seçenekler, terminaller ve bilinen ya da tahmini fiyatlar.
 - **Canlı takip.** Bütün yol haritada görünür; bineceğin, ineceğin ve aktarma yapacağın yer sesli söylenir.
 - **İleri tarihli plan.** Kalkış veya en geç varış gününü ve saatini seçebilirsin.
 - **Hattında duyuru varsa** hattın sayfasında ve rotanda görürsün.
@@ -53,12 +53,14 @@ Android 10 ve üstünde çalışır, Android 16 için hazırlanmıştır. Uygula
 - Uçakta ve tünelde GPS olmadığında konumun tahminidir; uygulama bunu belirtir.
 - Yalova'da canlı trafik verisi yoktur; bazı köy hatları eksiktir.
 - Ankara'da canlı trafik ve araç konumu yayımlanmaz. Dolmuş, Başkentray ve havalimanı servisi saatleri yaklaşıktır; birçok otobüs durağının yeri adresinden kestirilmiştir.
+- Antalya'da hat ve saatler belediyenin resmî yayını değil, açık bir topluluk derlemesidir. Alanya otobüslerinin süreleri, HAVAŞ ve teleferik saatleri yaklaşıktır.
+- Şehirlerarası otobüs fiyatları tahmindir; uçak fiyatı gösterilmez.
 
 **Gizlilik:** Hesap, reklam ve izleyici yoktur. Kayıtlı yerlerin telefonunda kalır. Harita, adres arama ve yürüyüş yolu için gereken konumlar OpenFreeMap, Photon ve FOSSGIS hizmetlerine gönderilir.
 
 ## Veri kaynakları ve teşekkür
 
-EGO, İETT, Metro İstanbul, İBB Açık Veri Portalı, Şehir Hatları, Havaist, Yalova Ulaş, Çınarcık Belediyesi, feribotseferleri.com.tr, minibussaatleri.com, dolmus.net, hemenhesap.com, enuygun.com (taban fiyatlar) · © [OpenStreetMap](https://www.openstreetmap.org/copyright) katkıcıları (ODbL) · OpenFreeMap, OpenMapTiles, Photon, FOSSGIS/OSRM, MapLibre · Onest ve Vazirmatn yazı tipleri (OFL).
+EGO, İETT, Metro İstanbul, İBB Açık Veri Portalı, Şehir Hatları, Havaist, Yalova Ulaş, Çınarcık Belediyesi, İDO, BUDO, Negmar, dolmus.net, hemenhesap.com (Yalova taksi tarifesi), AntalyaKart, [kk-gtfs](https://github.com/Egezenn/kk-gtfs) (CC0), Alanya Halk Otobüsleri Kooperatifi · uçuş ağı: [Vikipedi](https://en.wikipedia.org/wiki/List_of_airports_in_Turkey) (CC BY-SA 4.0) · © [OpenStreetMap](https://www.openstreetmap.org/copyright) katkıcıları (ODbL) · OpenFreeMap, OpenMapTiles, Photon, FOSSGIS/OSRM, MapLibre · Onest ve Vazirmatn yazı tipleri (OFL).
 
 `veri/` klasörü, uygulamanın indirdiği imzalı veri güncellemeleridir.
 
@@ -70,6 +72,6 @@ EGO, İETT, Metro İstanbul, İBB Açık Veri Portalı, Şehir Hatları, Havaist
 
 ## English
 
-**Ulaşımcı** (shown as *Journeyer* in English) plans public transport door to door in Ankara, Istanbul and Yalova and between all 81 provinces of Türkiye. It considers traffic, calculates fares, finds underground transfers, tracks your trip live with voice guidance, and has a home-screen widget. It comes in 11 languages and runs on Android 10 or later.
+**Ulaşımcı** (shown as *Journeyer* in English) plans public transport door to door in Ankara, Antalya, Istanbul and Yalova and between all 81 provinces of Türkiye. It considers traffic, calculates fares, finds underground transfers, tracks your trip live with voice guidance, and has a home-screen widget. It comes in 11 languages and runs on Android 10 or later.
 
 [Download the APK](https://github.com/serhateryaman/ulasimci/releases/latest), open it and allow the installation. Some timetables are approximate, and this is not an official app of any operator. No account, ads or trackers. All rights reserved; personal use only.

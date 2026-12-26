@@ -5,19 +5,19 @@
  },
  "dosyalar": {
   "network.bin": {
-   "surum": 2026122603,
+   "surum": 2026122604,
    "bicim": 2,
-   "sha256": "1cc891d70de5f8fb0417f60332cbef50d75b4a5653f062edf4b6cd751f5a9ba8"
+   "sha256": "ced4ec21007afc5837f88ba69ecd1ac4d3a1142a690b1bdbd03f381b9e153705"
   },
   "prices.json": {
-   "surum": 2026122601,
+   "surum": 2026122602,
    "bicim": 2,
-   "sha256": "49fcc317bbe32b78ac50f0dc261d380d205ae218391928a919b734cf010fc4cb"
+   "sha256": "78a4b23b0ced99e048d7152f51ee9ccacaccd70e6e3381f7cb3d405dce501133"
   },
   "places.bin": {
-   "surum": 2026122601,
+   "surum": 2026122602,
    "bicim": 2,
-   "sha256": "a429cdadb6179321d1c60cd127f831001f47bc1e5d9d9668c940e522f39d95ad"
+   "sha256": "ad8626727b80de25cc144aee05fdbbf1ee956392a9cd48c691d98c29f368e824"
   },
   "saatler.bin": {
    "surum": 2026122601,
