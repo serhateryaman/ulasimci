@@ -37,7 +37,7 @@
 ## Neler yapar?
 
 - **Kapıdan kapıya rota.** Metro, Marmaray, Başkentray, metrobüs, otobüs, tramvay, füniküler, teleferik, vapur, deniz otobüsü, havalimanı otobüsü, minibüs, dolmuş ve taksi bir arada.
-- **Süre gerçekçidir.** Durağa yürüyüş sokak ağından ölçülür, bekleme payı eklenir. İstanbul'da her yolun canlı hızı otobüsün süresine yansır; diğer saatler için o günün ve saatin beklenen trafiği kullanılır.
+- **Süre gerçekçidir.** Durağa yürüyüş sokak ağından ölçülür, bekleme payı eklenir. İstanbul'da ölçülen yolların canlı hızı otobüsün süresine yansır; diğer saatler için o günün ve saatin beklenen trafiği kullanılır.
 - **Ücret hesaplanır.** Kart türüne, mesafeye ve aktarma indirimine göre toplam ücret yazılır. Bilinmeyen ücret açıkça belirtilir.
 - **Yer altı aktarmalar.** İstasyonlar arasındaki geçitler gerçek uzunluklarıyla hesaplanır; sokağa çıkman gerekmiyorsa söylenir.
 - **Şehirlerarası ulaşım.** Uçak, tren, otobüs ve deniz otobüsü; birden çok aracı birleştiren seçenekler, terminaller ve bilinen ya da tahmini fiyatlar.
@@ -45,7 +45,10 @@
 - **Canlı takip.** Bütün yol haritada görünür, geçilecek ara duraklar açılıp kapanır; bineceğin, ineceğin ve aktarma yapacağın yer sesli söylenir.
 - **İnme uyarısı.** İneceğin duraktan 1, 2 veya 3 durak önce ve inerken telefon titrer; sen inene kadar yineler. Bağlı saat bildirimleri gösteriyorsa o da titrer.
 - **Çıkış hatırlatması.** Seçtiğin rota için ne zaman çıkacağın hatırlatılır; uyarıdan önce trafiğe yeniden bakılır.
-- **Yolda yeni rota.** Aracı kaçırırsan, erken inersen, durağını geçersen ya da hattın kapanırsa bulunduğun yerden yeni rota kendiliğinden başlar. İstersen yalnızca önerir.
+- **Kendiliğinden biniş ve iniş.** Araca bindiğin ve indiğin, konumundan ve adımlarından anlaşılır; düğmeye basman gerekmez. Süreler gerçek biniş saatine göre yenilenir.
+- **Geciken araç.** Otobüs gecikince kaçmış sayılmaz; gecikme yazılır, canlı konumu olan otobüsün geleceği saat kullanılır.
+- **Eksik yollar ve kazalar.** İBB'nin ölçmediği yolların bir bölümü otobüslerin hareketinden ve çevredeki ölçümlerden tahmin edilir, haritada kesikli çizilir. İBB'nin kaza, arıza ve yol çalışması duyuruları haritada ve rotanda görünür.
+- **Yolda yeni rota.** Erken inersen, durağını geçersen ya da hattın kapanırsa bulunduğun yerden yeni rota kendiliğinden başlar. İstersen yalnızca önerir. Aracı kaçırırsan yeni rota her zaman önce sana sorulur.
 - **Kapanan hattan geçirmez.** Kapalı hatlar, duraklar ve iptal edilen seferler duyurulardan okunur ve rotaya katılmaz.
 - **Düzenli yolculuklar.** Her gün gittiğin yolu günü ve saatiyle kaydedersin; o anki trafik ve duyurularla ne zaman çıkacağın bildirilir.
 - **Ulaşım harcaması.** Bindiğin araçların ücreti ay ay toplanır; İstanbul, Ankara ve Bursa'da onaylanabilen kart türleri için aylık abonmanla karşılaştırılır.
